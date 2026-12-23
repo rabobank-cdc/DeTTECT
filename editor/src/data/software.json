@@ -7795,6 +7795,17 @@
         "Windows"
       ],
       "autosuggest": "S9067 - TWOSTROKE"
+    },
+    {
+      "software_id": "S9069",
+      "software_name": "ARTEX",
+      "platforms": [
+        "IaaS",
+        "Linux",
+        "Network Devices",
+        "Windows"
+      ],
+      "autosuggest": "S9069 - ARTEX"
     }
   ],
   "ATT&CK-ICS": [
@@ -14964,6 +14975,17 @@
         "Windows"
       ],
       "autosuggest": "S9067 - TWOSTROKE"
+    },
+    {
+      "software_id": "S9069",
+      "software_name": "ARTEX",
+      "platforms": [
+        "IaaS",
+        "Linux",
+        "Network Devices",
+        "Windows"
+      ],
+      "autosuggest": "S9069 - ARTEX"
     }
   ],
   "ATT&CK-Mobile": [
